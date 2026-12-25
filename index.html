@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobin Thomas &amp; Ansu Rachel George — Wedding Invitation</title>
+  <meta name="description" content="With great joy and thanksgiving to God, we warmly invite you to the wedding ceremony of Jobin Thomas and Ansu Rachel George on Monday, 25 January 2027 at St. Mary's Orthodox Syrian Church, Pathircode." />
+  <meta name="theme-color" content="#FBF7F1" />
+
+  <!-- Google Fonts: Editorial Serif + Romantic Script + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="intro-active">
+  <!-- =========================================================
+       OPENING INTRO: AUTOMATIC TWO COUPLE HANDS COMING TOGETHER
+       ========================================================= -->
+  <div id="introOverlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation Opening">
+    <canvas id="introParticles" class="intro-particles" aria-hidden="true"></canvas>
+
+    <!-- Soft watercolor blush & gold floral framing on the opening curtain -->
+    <div class="intro-aura" aria-hidden="true"></div>
+    <img src="assets/floral_corner.png" alt="" class="intro-floral intro-floral--tl" aria-hidden="true" />
+    <img src="assets/floral_corner.png" alt="" class="intro-floral intro-floral--br" aria-hidden="true" />
+
+    <!-- Soft ornamental golden arch border -->
+    <div class="intro-frame" aria-hidden="true">
+      <div class="intro-corner intro-corner--tl"></div>
+      <div class="intro-corner intro-corner--tr"></div>
+      <div class="intro-corner intro-corner--bl"></div>
+      <div class="intro-corner intro-corner--br"></div>
+    </div>
+
+    <!-- Top sacred cross + monogram -->
+    <header class="intro-header">
+      <svg class="sacred-cross sacred-cross--intro" viewBox="0 0 36 48" width="26" height="35" aria-hidden="true">
+        <path d="M18 3v42M8 15h20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="18" cy="15" r="3" fill="none" stroke="currentColor" stroke-width="1.1"/>
+        <circle cx="18" cy="3" r="1.4" fill="currentColor"/>
+        <circle cx="8" cy="15" r="1.4" fill="currentColor"/>
+        <circle cx="28" cy="15" r="1.4" fill="currentColor"/>
+        <circle cx="18" cy="45" r="1.4" fill="currentColor"/>
+      </svg>
+      <p class="intro-kicker">Together in Christ</p>
+      <h1 class="intro-monogram">
+        <span>Jobin</span>
+        <span class="intro-amp">&amp;</span>
+        <span>Ansu</span>
+      </h1>
+      <p class="intro-date">25 &middot; 01 &middot; 2027</p>
+    </header>
+
+    <!-- Center stage: luminous two hands smoothly uniting -->
+    <div class="hands-stage" id="handsStage" aria-hidden="true">
+      <!-- Rotating sacred golden light rays behind the clasp -->
+      <div class="unity-rays"></div>
+      <div class="unity-glow" id="unityGlow"></div>
+
+      <!-- Hand-drawn animated antique gold halo crest -->
+      <svg class="unity-halo" viewBox="0 0 260 260" aria-hidden="true">
+        <circle class="halo-outer" cx="130" cy="130" r="118" fill="none" stroke="currentColor" stroke-width="0.9"/>
+        <circle class="halo-inner" cx="130" cy="130" r="106" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 6"/>
+        <!-- Subtle diamond star points at cardinal directions -->
+        <g class="halo-stars" fill="currentColor">
+          <path d="M130 2l2.2 6.8L139 11l-6.8 2.2L130 20l-2.2-6.8L121 11l6.8-2.2z"/>
+          <path d="M130 240l2.2 6.8L139 249l-6.8 2.2L130 258l-2.2-6.8L121 249l6.8-2.2z"/>
+          <path d="M12 124l1.8 5.2L19 131l-5.2 1.8L12 138l-1.8-5.2L5 131l5.2-1.8z"/>
+          <path d="M248 124l1.8 5.2L255 131l-5.2 1.8L248 138l-1.8-5.2L241 131l5.2-1.8z"/>
+        </g>
+      </svg>
+
+      <div class="unity-ring unity-ring--1"></div>
+      <div class="unity-ring unity-ring--2"></div>
+      <div class="unity-sparkles" id="unitySparkles"></div>
+      <div class="unity-petals" id="unityPetals"></div>
+
+      <div class="hands-viewport">
+        <!-- Left half: Groom's hand (true transparent PNG) -->
+        <div class="hand-half hand-half--left">
+          <img
+            src="assets/hand_left.png"
+            alt="Groom's hand reaching toward the bride"
+            class="hand-img hand-img--left"
+            draggable="false"
+          />
+        </div>
+        <!-- Right half: Bride's hand (true transparent PNG) -->
+        <div class="hand-half hand-half--right">
+          <img
+            src="assets/hand_right.png"
+            alt="Bride's hand reaching toward the groom"
+            class="hand-img hand-img--right"
+            draggable="false"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle glowing scripture revealed cleanly below hands when they meet -->
+    <p class="unity-whisper" id="unityWhisper">
+      &ldquo;And above all these put on love, which binds everything together in perfect harmony.&rdquo;
+      <span>Colossians 3:14</span>
+    </p>
+
+    <!-- Subtle footer controls during automatic opening -->
+    <div class="intro-footer" id="introFooter">
+      <div class="intro-progress" aria-hidden="true">
+        <span class="intro-progress__bar" id="introProgressBar"></span>
+      </div>
+      <p class="intro-status" id="introStatus">Two hands, one covenant in Christ&hellip;</p>
+      <div class="intro-footer__links">
+        <button type="button" id="introSoundBtn" class="btn-intro-chip" hidden>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+          </svg>
+          <span>Tap for music</span>
+        </button>
+        <button type="button" id="skipIntroBtn" class="btn-silent">Skip intro</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand" aria-label="Jobin and Ansu Home">
+        <span class="nav-brand__mono">J &amp; A</span>
+        <span class="nav-brand__date">25.01.2027</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#couple">Couple</a>
+        <a href="#events">Events</a>
+        <a href="#bible-quotes">Bible Quotes</a>
+        <a href="#wishes">WhatsApp Wishes</a>
+      </div>
+
+      <div class="nav-controls">
+        <button type="button" id="navAudioBtn" class="icon-btn" aria-label="Toggle wedding music" title="Play / Pause Music">
+          <span class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#home" class="drawer-link">Home</a>
+    <a href="#couple" class="drawer-link">The Couple</a>
+    <a href="#events" class="drawer-link">Wedding Schedule</a>
+    <a href="#bible-quotes" class="drawer-link">Bible Quotes</a>
+    <a href="#wishes" class="drawer-link">WhatsApp Wishes</a>
+    <button type="button" class="drawer-link drawer-replay" data-replay-intro>Replay Opening</button>
+  </div>
+
+  <!-- =========================================================
+       MAIN WEDDING INVITATION PORTFOLIO
+       ========================================================= -->
+  <main id="mainContent" class="main-content">
+    <!-- Ambient floating petals layer -->
+    <canvas id="ambientCanvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="home" class="hero">
+      <div class="hero-wash hero-wash--blush" aria-hidden="true"></div>
+      <div class="hero-wash hero-wash--sky" aria-hidden="true"></div>
+
+      <!-- Delicate corner florals (true transparent PNGs) -->
+      <img src="assets/floral_corner.png" alt="" class="floral-deco floral-deco--tl" aria-hidden="true" />
+      <img src="assets/floral_corner.png" alt="" class="floral-deco floral-deco--tr" aria-hidden="true" />
+
+      <!-- Two Interlocking Wedding Rings Rotating Together on One Side -->
+      <div class="floating-rings-side" aria-label="Two interlocking wedding rings">
+        <div class="rings-orbit-glow" aria-hidden="true"></div>
+        <div class="rings-3d-stage" aria-hidden="true">
+          <div class="rings-spinner">
+            <svg class="interlocked-rings-svg" viewBox="0 0 180 120" width="150" height="100">
+              <defs>
+                <linearGradient id="goldRingGroom" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f8e8b8"/>
+                  <stop offset="28%" stop-color="#c99646"/>
+                  <stop offset="52%" stop-color="#fff0c6"/>
+                  <stop offset="76%" stop-color="#9e6d28"/>
+                  <stop offset="100%" stop-color="#e9c878"/>
+                </linearGradient>
+                <linearGradient id="goldRingBride" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#fdebd0"/>
+                  <stop offset="30%" stop-color="#cc8d58"/>
+                  <stop offset="55%" stop-color="#fff4df"/>
+                  <stop offset="80%" stop-color="#9a6434"/>
+                  <stop offset="100%" stop-color="#f0cba2"/>
+                </linearGradient>
+                <linearGradient id="diamondFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="48%" stop-color="#e3f2ff"/>
+                  <stop offset="100%" stop-color="#ffe7b3"/>
+                </linearGradient>
+                <filter id="ringSoftGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#9a6d2a" flood-opacity="0.28"/>
+                </filter>
+              </defs>
+
+              <g filter="url(#ringSoftGlow)">
+                <!-- Groom's Ring (back half behind bride's ring) -->
+                <circle cx="70" cy="64" r="35" fill="none" stroke="url(#goldRingGroom)" stroke-width="10"/>
+                <circle cx="70" cy="64" r="35" fill="none" stroke="#fff7df" stroke-width="1.3" opacity="0.65"/>
+
+                <!-- Bride's Ring (slightly slimmer rose-gold band) -->
+                <circle cx="110" cy="60" r="33" fill="none" stroke="url(#goldRingBride)" stroke-width="8.2"/>
+                <circle cx="110" cy="60" r="33" fill="none" stroke="#fff8ea" stroke-width="1.2" opacity="0.7"/>
+
+                <!-- Interlock over-arc: brings groom's upper arc cleanly IN FRONT of bride's left side -->
+                <path d="M 88 33 A 35 35 0 0 1 104 60" fill="none" stroke="url(#goldRingGroom)" stroke-width="10" stroke-linecap="butt"/>
+                <path d="M 88 33 A 35 35 0 0 1 104 60" fill="none" stroke="#fff7df" stroke-width="1.3" opacity="0.65"/>
+
+                <!-- Solitaire Diamond Crown on Bride's Ring -->
+                <g transform="translate(120, 22)">
+                  <polygon points="0,-10 9,-2 0,8 -9,-2" fill="url(#diamondFacet)" stroke="#e4c890" stroke-width="0.9"/>
+                  <line x1="-9" y1="-2" x2="9" y2="-2" stroke="#ffffff" stroke-width="0.8" opacity="0.9"/>
+                  <line x1="0" y1="-10" x2="0" y2="8" stroke="#ffffff" stroke-width="0.7" opacity="0.85"/>
+                </g>
+                <!-- Twinkling diamond star glint -->
+                <path class="diamond-star" d="M120 2 l1.6 5.2 L127 8.8 l-5.4 1.6 L120 15.6 l-1.6-5.2 L113 8.8 l5.4-1.6 z" fill="#fffdf6"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <span class="rings-side-label">Bound in Love</span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="reveal hero-badge">
+          <svg class="sacred-cross" viewBox="0 0 36 48" width="18" height="24" aria-hidden="true">
+            <path d="M18 3v42M8 15h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="18" cy="15" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+          <span>Colossians 3:14</span>
+        </div>
+
+        <div class="hero-grid">
+          <!-- Framed Hero Illustration -->
+          <div class="hero-art reveal reveal--delay-1">
+            <div class="arch-frame">
+              <div class="arch-frame__gold" aria-hidden="true"></div>
+              <img
+                src="assets/couple_hero.png"
+                alt="Watercolor illustration of Jobin Thomas and Ansu Rachel George beneath a floral arch"
+                class="arch-frame__img"
+              />
+            </div>
+            <div class="hero-art__caption">
+              <span>Holy Matrimony</span>
+              <span class="dot">&bull;</span>
+              <span>Pathircode, Kerala</span>
+            </div>
+          </div>
+
+          <!-- Hero Invitation Typography -->
+          <div class="hero-copy">
+            <p class="hero-prelude reveal reveal--delay-1">
+              With great joy and thanksgiving to God,<br />
+              we cordially invite you to the wedding ceremony of our son
+            </p>
+
+            <div class="hero-names reveal reveal--delay-2">
+              <span class="name-role">Groom</span>
+              <h1 class="script-name">Jobin Thomas</h1>
+              <div class="ampersand-divider" aria-hidden="true">
+                <span class="line"></span>
+                <svg class="rings-icon" viewBox="0 0 64 36" width="44" height="25">
+                  <circle cx="23" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="2.1"/>
+                  <circle cx="41" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="2.1"/>
+                  <path d="M23 6l2.5-3.5L28 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                </svg>
+                <span class="line"></span>
+              </div>
+              <span class="name-role">Bride</span>
+              <h2 class="script-name">Ansu Rachel George</h2>
+            </div>
+
+            <div class="hero-date-card reveal reveal--delay-3">
+              <div class="hero-date-card__item">
+                <span class="meta-label">Wedding Date</span>
+                <span class="meta-value">25 &middot; 01 &middot; 2027</span>
+                <span class="meta-sub">Monday</span>
+              </div>
+              <span class="hero-date-card__sep" aria-hidden="true"></span>
+              <div class="hero-date-card__item">
+                <span class="meta-label">Ceremony Time</span>
+                <span class="meta-value">03:00 PM</span>
+                <span class="meta-sub">IST &middot; Pathircode</span>
+              </div>
+            </div>
+
+            <!-- Live Countdown -->
+            <div class="countdown reveal reveal--delay-3" id="countdown" aria-label="Countdown to the wedding ceremony">
+              <div class="countdown__unit">
+                <span class="countdown__num" id="cdDays">00</span>
+                <span class="countdown__lbl">Days</span>
+              </div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" id="cdHours">00</span>
+                <span class="countdown__lbl">Hours</span>
+              </div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" id="cdMins">00</span>
+                <span class="countdown__lbl">Minutes</span>
+              </div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" id="cdSecs">00</span>
+                <span class="countdown__lbl">Seconds</span>
+              </div>
+            </div>
+            <p class="countdown-done" id="countdownDone" hidden>
+              Today we unite in Christ &mdash; Praise be to God!
+            </p>
+
+            <div class="hero-cta reveal reveal--delay-4">
+              <a href="#events" class="btn btn--primary">View Schedule</a>
+              <a href="#wishes" class="btn btn--outline">RSVP &amp; Wishes</a>
+              <button type="button" class="btn btn--ghost" data-view-card>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 10h18M8 2v4M16 2v4"/>
+                </svg>
+                <span>Original Card</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#scripture" class="scroll-cue" aria-label="Scroll to scripture">
+        <span>Scroll</span>
+        <span class="scroll-cue__line"></span>
+      </a>
+    </section>
+
+    <!-- ============ SCRIPTURE BANNER ============ -->
+    <section id="scripture" class="scripture-banner">
+      <div class="container container--narrow reveal">
+        <div class="ornament-line" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2v20M7 8h10"/>
+          </svg>
+          <span></span>
+        </div>
+        <blockquote class="scripture-quote">
+          &ldquo;And above all these put on love, which binds everything together in perfect harmony.&rdquo;
+        </blockquote>
+        <cite class="scripture-ref">Colossians 3:14</cite>
+      </div>
+    </section>
+
+    <!-- ============ THE COUPLE & FAMILIES ============ -->
+    <section id="couple" class="section couple-section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Two Families, One Covenant</span>
+          <h2 class="section-title">The Bride &amp; Groom</h2>
+          <p class="section-subtitle">
+            We warmly invite you to share in our joy as we take our sacred vows in the presence of God.
+          </p>
+        </header>
+
+        <div class="couple-grid">
+          <!-- Groom Card -->
+          <article class="person-card reveal reveal--delay-1">
+            <div class="person-card__accent" aria-hidden="true"></div>
+            <div class="person-card__monogram" aria-hidden="true">J</div>
+            <span class="person-card__role">The Groom</span>
+            <h3 class="person-card__name">Jobin Thomas</h3>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="person-card__parents">
+              <span class="label">Son of</span>
+              <strong>Thomas KM &amp; Lissy Thomas</strong>
+            </p>
+            <address class="person-card__address">
+              Nalupilakkal House<br />
+              Pathiricode PO, Malappuram District
+            </address>
+            <button type="button" class="copy-chip" data-copy="Nalupilakkal House, Pathiricode PO, Malappuram District">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="9" y="9" width="12" height="12" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span>Copy Address</span>
+            </button>
+          </article>
+
+          <!-- Center Interlocking Rings -->
+          <div class="couple-bridge reveal reveal--delay-2" aria-hidden="true">
+            <span class="bridge-line"></span>
+            <div class="bridge-emblem">
+              <svg viewBox="0 0 64 40" width="52" height="32">
+                <circle cx="23" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="41" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M23 7l3-4.5L29 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                <circle cx="26" cy="4.8" r="1.4" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="bridge-line"></span>
+          </div>
+
+          <!-- Bride Card -->
+          <article class="person-card reveal reveal--delay-2">
+            <div class="person-card__accent" aria-hidden="true"></div>
+            <div class="person-card__monogram" aria-hidden="true">A</div>
+            <span class="person-card__role">The Bride</span>
+            <h3 class="person-card__name">Ansu Rachel George</h3>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="person-card__parents">
+              <span class="label">Daughter of</span>
+              <strong>George Kurian &amp; Lalu George</strong>
+            </p>
+            <address class="person-card__address">
+              Thakidiyil (H),<br />
+              Melpadam PO, Mannar
+            </address>
+            <button type="button" class="copy-chip" data-copy="Thakidiyil (H), Melpadam PO, Mannar">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="9" y="9" width="12" height="12" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span>Copy Address</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WEDDING EVENTS & VENUES ============ -->
+    <section id="events" class="section events-section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Monday, 25 January 2027</span>
+          <h2 class="section-title">Wedding Celebration</h2>
+          <p class="section-subtitle">
+            Join us for the sacred blessing of our marriage followed by a joyful wedding feast.
+          </p>
+        </header>
+
+        <div class="events-grid">
+          <!-- Event 1: Ceremony -->
+          <article class="event-card event-card--ceremony reveal reveal--delay-1">
+            <div class="event-card__media event-card__media--church">
+              <!-- Bespoke Architectural SVG Illustration: St. Mary's Orthodox Syrian Church -->
+              <svg class="church-illustration" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of St. Mary's Orthodox Syrian Church, Pathircode">
+                <defs>
+                  <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e5eef4"/>
+                    <stop offset="52%" stop-color="#f8f2e9"/>
+                    <stop offset="100%" stop-color="#fbf7f1"/>
+                  </linearGradient>
+                  <radialGradient id="morningSun" cx="50%" cy="32%" r="45%">
+                    <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.95"/>
+                    <stop offset="55%" stop-color="#f8e3dc" stop-opacity="0.38"/>
+                    <stop offset="100%" stop-color="#fbf7f1" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fffdf9"/>
+                    <stop offset="100%" stop-color="#eee4d6"/>
+                  </linearGradient>
+                  <linearGradient id="goldCross" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#e3c685"/>
+                    <stop offset="100%" stop-color="#a87b3a"/>
+                  </linearGradient>
+                  <linearGradient id="roofTint" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2c3a57"/>
+                    <stop offset="100%" stop-color="#1d2840"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Soft watercolor sky & morning halo -->
+                <rect width="640" height="400" fill="url(#skyWash)"/>
+                <circle cx="320" cy="128" r="195" fill="url(#morningSun)"/>
+
+                <!-- Distant foliage hills -->
+                <path d="M0 322 Q110 278 210 310 T430 306 T640 296 L640 400 L0 400 Z" fill="#dce4d8" opacity="0.72"/>
+                <path d="M0 338 Q160 305 320 330 T640 320 L640 400 L0 400 Z" fill="#c9d5c4" opacity="0.58"/>
+
+                <!-- Left & right slender olive/palm trees -->
+                <g opacity="0.72">
+                  <path d="M132 332 Q128 290 122 252" stroke="#7d8f76" stroke-width="3" fill="none"/>
+                  <ellipse cx="110" cy="248" rx="22" ry="12" transform="rotate(-18 110 248)" fill="#a8bba2"/>
+                  <ellipse cx="136" cy="242" rx="20" ry="11" transform="rotate(14 136 242)" fill="#96ad8f"/>
+                  <ellipse cx="122" cy="228" rx="18" ry="12" fill="#b4c4ad"/>
+
+                  <path d="M510 332 Q514 294 520 256" stroke="#7d8f76" stroke-width="3" fill="none"/>
+                  <ellipse cx="504" cy="246" rx="21" ry="12" transform="rotate(-15 504 246)" fill="#9eb297"/>
+                  <ellipse cx="534" cy="252" rx="22" ry="11" transform="rotate(20 534 252)" fill="#b2c2ab"/>
+                  <ellipse cx="520" cy="230" rx="17" ry="11" fill="#8fa588"/>
+                </g>
+
+                <!-- Church foundation shadow -->
+                <ellipse cx="320" cy="336" rx="178" ry="16" fill="#1d2840" opacity="0.08"/>
+
+                <!-- Side sanctuary wings -->
+                <rect x="190" y="232" width="260" height="104" rx="2" fill="url(#wallGrad)" stroke="#c7b293" stroke-width="1.4"/>
+                <polygon points="182,234 260,190 380,190 458,234" fill="url(#roofTint)"/>
+                <line x1="184" y1="234" x2="456" y2="234" stroke="#b88b4a" stroke-width="2"/>
+
+                <!-- Side arched windows -->
+                <g fill="#2c3a57" opacity="0.78">
+                  <path d="M214 294 v-24 a11 11 0 0 1 22 0 v24 z"/>
+                  <path d="M404 294 v-24 a11 11 0 0 1 22 0 v24 z"/>
+                </g>
+                <g fill="none" stroke="#b88b4a" stroke-width="1.3">
+                  <path d="M214 294 v-24 a11 11 0 0 1 22 0 v24 z"/>
+                  <path d="M404 294 v-24 a11 11 0 0 1 22 0 v24 z"/>
+                </g>
+
+                <!-- Central classical nave & bell tower -->
+                <rect x="260" y="158" width="120" height="178" fill="url(#wallGrad)" stroke="#c7b293" stroke-width="1.5"/>
+                <!-- Upper gable facade -->
+                <polygon points="248,162 320,104 392,162" fill="url(#wallGrad)" stroke="#c7b293" stroke-width="1.5"/>
+                <polygon points="242,164 320,98 398,164 390,164 320,106 250,164" fill="url(#roofTint)"/>
+                <!-- Cornice gold trim -->
+                <line x1="256" y1="164" x2="384" y2="164" stroke="#b88b4a" stroke-width="2.2"/>
+                <line x1="258" y1="214" x2="382" y2="214" stroke="#d1b589" stroke-width="1.4"/>
+
+                <!-- Bell tower belfry turret -->
+                <rect x="292" y="116" width="56" height="44" rx="2" fill="#fffdf9" stroke="#c7b293" stroke-width="1.2" opacity="0.96"/>
+                <path d="M306 154 v-16 a14 14 0 0 1 28 0 v16 z" fill="#2c3a57" opacity="0.82"/>
+                <path d="M306 154 v-16 a14 14 0 0 1 28 0 v16 z" fill="none" stroke="#b88b4a" stroke-width="1.3"/>
+                <!-- Small hanging bell -->
+                <path d="M316 142 q4 -8 8 0 l2 5 h-12 z" fill="#c9a15d"/>
+
+                <!-- Ornate golden Orthodox cross at apex -->
+                <g stroke="url(#goldCross)" stroke-width="3.2" stroke-linecap="round">
+                  <line x1="320" y1="42" x2="320" y2="98"/>
+                  <line x1="298" y1="62" x2="342" y2="62"/>
+                </g>
+                <g fill="#c89e58">
+                  <circle cx="320" cy="42" r="3"/>
+                  <circle cx="298" cy="62" r="2.7"/>
+                  <circle cx="342" cy="62" r="2.7"/>
+                  <circle cx="320" cy="62" r="4.2" fill="#fffdf8" stroke="#b88b4a" stroke-width="1.8"/>
+                </g>
+
+                <!-- Rose window / round emblem -->
+                <circle cx="320" cy="190" r="14" fill="#f5e3df" stroke="#b88b4a" stroke-width="1.8"/>
+                <circle cx="320" cy="190" r="7" fill="none" stroke="#931d2d" stroke-width="1.2" opacity="0.7"/>
+                <line x1="320" y1="178" x2="320" y2="202" stroke="#b88b4a" stroke-width="1"/>
+                <line x1="308" y1="190" x2="332" y2="190" stroke="#b88b4a" stroke-width="1"/>
+
+                <!-- Main arched sanctuary doors -->
+                <path d="M294 336 v-66 a26 26 0 0 1 52 0 v66 z" fill="#6d222d"/>
+                <path d="M298 336 v-64 a22 22 0 0 1 44 0 v64 z" fill="#822937"/>
+                <line x1="320" y1="250" x2="320" y2="336" stroke="#b88b4a" stroke-width="1.6"/>
+                <path d="M294 336 v-66 a26 26 0 0 1 52 0 v66 z" fill="none" stroke="#b88b4a" stroke-width="2"/>
+
+                <!-- Front steps -->
+                <rect x="278" y="332" width="84" height="5" rx="1" fill="#e5d9c7" stroke="#c7b293" stroke-width="0.9"/>
+                <rect x="266" y="337" width="108" height="6" rx="1" fill="#dcd0be" stroke="#c7b293" stroke-width="0.9"/>
+
+                <!-- Gentle walkway -->
+                <path d="M292 343 L348 343 L392 400 L248 400 Z" fill="#efe6d8" opacity="0.8"/>
+
+                <!-- Subtle foreground watercolor label -->
+                <text x="320" y="376" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="18" fill="#1d2840" opacity="0.85">
+                  St. Mary&rsquo;s Orthodox Syrian Church, Pathircode
+                </text>
+              </svg>
+              <span class="event-pill">03:00 PM</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-tag">Sacred Vows</span>
+              <h3 class="event-title">Wedding Ceremony</h3>
+              <ul class="event-meta">
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2"/>
+                    <path d="M16 2v4M8 2v4M3 10h18"/>
+                  </svg>
+                  <span>Monday, <strong>25 January 2027</strong></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                  <span><strong>03:00 PM</strong> (IST)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  <span><strong>St. Mary&rsquo;s Orthodox Syrian Church</strong>, Pathircode</span>
+                </li>
+              </ul>
+
+              <div class="event-actions">
+                <a
+                  href="https://maps.app.goo.gl/tujeMFHk1ZKXdZbW9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                >Open in Maps</a>
+                <button type="button" class="btn btn--outline btn--sm" data-ics="ceremony">Add to Calendar</button>
+                <button type="button" class="btn btn--ghost btn--sm" data-copy="St. Mary's Orthodox Syrian Church, Pathircode, Malappuram District, Kerala">Copy Venue</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 2: Wedding Feast -->
+          <article class="event-card event-card--feast reveal reveal--delay-2">
+            <div class="event-card__banner">
+              <div class="feast-emblem" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M24 8c-6 0-10 4-10 10 0 5.5 4.2 10 10 10s10-4.5 10-10c0-6-4-10-10-10z" opacity="0.25"/>
+                  <path d="M12 31h24M16 31c0-6.5 3.6-12 8-12s8 5.5 8 12"/>
+                  <path d="M24 16v3M10 35h28a1 1 0 0 1 0 2H10a1 1 0 0 1 0-2z"/>
+                  <path d="M21 15.5a3 3 0 0 1 6 0"/>
+                  <path d="M18 11l1.5 2M30 11l-1.5 2M24 8.5V11"/>
+                </svg>
+              </div>
+              <p class="feast-banner-sub">Followed by</p>
+              <h4 class="feast-banner-title">Wedding Feast</h4>
+              <span class="event-pill event-pill--light">06:00 PM</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-tag">Fellowship &amp; Dinner</span>
+              <h3 class="event-title">Reception &amp; Feast</h3>
+              <ul class="event-meta">
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2"/>
+                    <path d="M16 2v4M8 2v4M3 10h18"/>
+                  </svg>
+                  <span>Monday, <strong>25 January 2027</strong></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                  <span><strong>06:00 PM</strong> (IST)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  <span><strong>Anex Auditorium</strong>, Melattur</span>
+                </li>
+              </ul>
+
+              <div class="event-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Anex+Auditorium,+Melattur,+Malappuram,+Kerala"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                >Open in Maps</a>
+                <button type="button" class="btn btn--outline btn--sm" data-ics="feast">Add to Calendar</button>
+                <button type="button" class="btn btn--ghost btn--sm" data-copy="Anex Auditorium, Melattur, Malappuram District, Kerala">Copy Venue</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Day-of Timeline Strip -->
+        <div class="timeline-strip reveal">
+          <div class="timeline-node">
+            <span class="time">02:45 PM</span>
+            <span class="dot"></span>
+            <span class="desc">Arrival at Church</span>
+          </div>
+          <div class="timeline-line" aria-hidden="true"></div>
+          <div class="timeline-node">
+            <span class="time">03:00 PM</span>
+            <span class="dot dot--gold"></span>
+            <span class="desc">Holy Matrimony</span>
+          </div>
+          <div class="timeline-line" aria-hidden="true"></div>
+          <div class="timeline-node">
+            <span class="time">06:00 PM</span>
+            <span class="dot dot--crimson"></span>
+            <span class="desc">Wedding Feast</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BIBLE QUOTES & WALKING COUPLE ANIMATION ============ -->
+    <section id="bible-quotes" class="section bible-section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Blessed Scriptures &amp; Journey</span>
+          <h2 class="section-title">Walking Together in Faith</h2>
+          <p class="section-subtitle">
+            Timeless verses of Christian love as Jobin and Ansu begin their walk hand in hand toward forever.
+          </p>
+        </header>
+
+        <!-- Animated Walking Couple Film Stage (Back View) -->
+        <div class="walk-cinema reveal" id="walkCinema" aria-label="Animated scene of Jobin and Ansu walking hand in hand toward the church">
+          <!-- Warm golden dawn sky & cathedral light rays -->
+          <div class="walk-sky" aria-hidden="true"></div>
+          <div class="walk-sun" aria-hidden="true"></div>
+          <div class="walk-rays" aria-hidden="true"></div>
+
+          <!-- Distant sunlit sanctuary silhouette -->
+          <svg class="walk-church-bg" viewBox="0 0 240 200" aria-hidden="true">
+            <g fill="#fffdf8" opacity="0.86">
+              <polygon points="120,42 152,78 88,78"/>
+              <rect x="92" y="78" width="56" height="92"/>
+              <rect x="52" y="108" width="136" height="62"/>
+              <polygon points="48,110 92,88 148,88 192,110"/>
+            </g>
+            <g stroke="#d2aa62" stroke-width="2.4" stroke-linecap="round">
+              <line x1="120" y1="12" x2="120" y2="44"/>
+              <line x1="108" y1="24" x2="132" y2="24"/>
+            </g>
+            <path d="M108 170 v-28 a12 12 0 0 1 24 0 v28 z" fill="#b88b4a" opacity="0.32"/>
+          </svg>
+
+          <!-- Perspective foliage & floral arches passing softly outward -->
+          <div class="walk-trees walk-trees--left" aria-hidden="true">
+            <span class="tree tree--1"></span>
+            <span class="tree tree--2"></span>
+            <span class="tree tree--3"></span>
+          </div>
+          <div class="walk-trees walk-trees--right" aria-hidden="true">
+            <span class="tree tree--1"></span>
+            <span class="tree tree--2"></span>
+            <span class="tree tree--3"></span>
+          </div>
+
+          <!-- Perspective garden aisle pathway -->
+          <div class="walk-ground" aria-hidden="true">
+            <div class="walk-aisle"></div>
+            <div class="walk-aisle-edge walk-aisle-edge--left"></div>
+            <div class="walk-aisle-edge walk-aisle-edge--right"></div>
+          </div>
+
+          <!-- Drifting golden light dust & blush rose petals -->
+          <canvas id="walkPetalsCanvas" class="walk-petals-canvas" aria-hidden="true"></canvas>
+
+          <!-- Animated back-view couple walking away together -->
+          <div class="walk-couple-track" id="walkCoupleTrack">
+            <div class="walk-couple-shadow" aria-hidden="true"></div>
+            <img
+              src="assets/couple_walking.png"
+              alt="Back view of Jobin and Ansu walking hand in hand down the church aisle"
+              class="walk-couple-img"
+              draggable="false"
+            />
+          </div>
+
+          <!-- Floating poetic subtitle & cinema controls -->
+          <div class="walk-caption">
+            <p>&ldquo;Two are better than one&hellip; for if either of them falls down, one can help the other up.&rdquo;</p>
+            <span>Ecclesiastes 4:9&ndash;10</span>
+          </div>
+
+          <div class="walk-controls">
+            <button type="button" id="walkToggleBtn" class="walk-ctrl-btn" aria-label="Pause walking animation">
+              <span id="walkToggleText">Pause</span>
+            </button>
+            <button type="button" id="walkReplayBtn" class="walk-ctrl-btn" aria-label="Replay walking animation">
+              Replay
+            </button>
+          </div>
+        </div>
+
+        <!-- Curated Christian Wedding Bible Quotes -->
+        <div class="quotes-grid">
+          <article class="quote-card reveal">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;Love is patient, love is kind. It does not envy, it does not boast, it is not proud&hellip; It always protects, always trusts, always hopes, always perseveres.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">1 Corinthians 13:4, 7</cite>
+          </article>
+
+          <article class="quote-card reveal reveal--delay-1">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;Therefore what God has joined together, let no one separate.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">Mark 10:9</cite>
+          </article>
+
+          <article class="quote-card reveal reveal--delay-2">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;I have found the one whom my soul loves.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">Song of Solomon 3:4</cite>
+          </article>
+
+          <article class="quote-card reveal reveal--delay-1">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;And above all these put on love, which binds everything together in perfect harmony.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">Colossians 3:14</cite>
+          </article>
+
+          <article class="quote-card reveal reveal--delay-2">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;Be completely humble and gentle; be patient, bearing with one another in love.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">Ephesians 4:2</cite>
+          </article>
+
+          <article class="quote-card reveal reveal--delay-3">
+            <svg class="quote-cross" viewBox="0 0 24 32" width="16" height="22" aria-hidden="true">
+              <path d="M12 2v28M5 11h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <blockquote class="quote-card__text">
+              &ldquo;A cord of three strands is not quickly broken.&rdquo;
+            </blockquote>
+            <cite class="quote-card__ref">Ecclesiastes 4:12</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RSVP & BLESSINGS WALL ============ -->
+    <section id="wishes" class="section wishes-section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Share Your Joy &amp; Prayers</span>
+          <h2 class="section-title">Send Wishes via WhatsApp</h2>
+          <p class="section-subtitle">
+            Write your blessing below &mdash; it will open WhatsApp directly to share your wishes with the family at <strong>+91 7736931582</strong>.
+          </p>
+        </header>
+
+        <div class="wishes-layout">
+          <form id="wishForm" class="wish-form reveal" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="guestName">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="guestName" name="guestName" required maxlength="80" placeholder="e.g., Thomas &amp; Family" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="guestCount">Guests</label>
+                <select id="guestCount" name="guestCount">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5+">5+ Family Members</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Attendance</label>
+              <div class="radio-group" role="radiogroup" aria-label="Will you be attending?">
+                <label class="radio-pill">
+                  <input type="radio" name="attendance" value="Attending" checked />
+                  <span>Joyfully Attending</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="attendance" value="Praying" />
+                  <span>Sending Prayers</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="guestMessage">Blessing or Wish <span aria-hidden="true">*</span></label>
+              <textarea id="guestMessage" name="guestMessage" rows="4" required maxlength="360" placeholder="Write your prayers and wishes for Jobin &amp; Ansu..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--whatsapp btn--block">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.66-.62-2.92-1.26-4.82-4.21-4.97-4.41-.14-.2-1.18-1.58-1.18-3.01 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.52-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.08.13.08.7-.16 1.38z"/>
+              </svg>
+              <span>Send Wish on WhatsApp</span>
+            </button>
+
+            <a
+              href="https://wa.me/917736931582?text=Warm%20wedding%20wishes%20and%20blessings%20to%20Jobin%20%26%20Ansu!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--block btn--sm"
+            >Open Direct Chat &middot; +91 7736931582</a>
+
+            <p class="form-note">Opens WhatsApp with your formatted message ready to send, and saves a copy to the board beside this form.</p>
+          </form>
+
+          <div class="wishes-board reveal reveal--delay-1">
+            <div class="wishes-board__head">
+              <h3>Blessings Wall</h3>
+              <span class="wishes-count" id="wishesCount">0 notes</span>
+            </div>
+            <div id="wishesList" class="wishes-list" aria-live="polite">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <div class="container container--narrow reveal">
+        <div class="ornament-line" aria-hidden="true">
+          <span></span>
+          <svg class="rings-icon" viewBox="0 0 64 36" width="40" height="22">
+            <circle cx="23" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="41" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <span></span>
+        </div>
+
+        <p class="footer-blessing">
+          Your presence will make our celebration<br />
+          more joyful and blessed.
+        </p>
+
+        <h2 class="footer-names">Jobin &amp; Ansu</h2>
+        <p class="footer-meta">Monday, 25 January 2027 &middot; Pathircode &amp; Melattur</p>
+
+        <div class="footer-actions">
+          <button type="button" class="btn btn--outline btn--sm" data-replay-intro>Replay Hands Opening</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-view-card>View Original Card</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-ics="both">Save Both Events (.ics)</button>
+        </div>
+
+        <p class="footer-verse">&ldquo;Colossians 3:14&rdquo; &middot; With love from the Thomas &amp; George families</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =========================================================
+       FLOATING MINI MUSIC PLAYER
+       ========================================================= -->
+  <aside class="music-widget" id="musicWidget" aria-label="Wedding Music Player">
+    <div class="music-panel" id="musicPanel" hidden>
+      <div class="music-panel__head">
+        <div>
+          <span class="music-panel__tag">Now Playing</span>
+          <p class="music-panel__title" id="trackTitle">Canon of Grace</p>
+        </div>
+        <button type="button" id="closeMusicPanel" class="music-panel__close" aria-label="Collapse music player">&times;</button>
+      </div>
+
+      <div class="track-switch" role="group" aria-label="Choose soundtrack">
+        <button type="button" class="track-btn is-active" data-track="canon">Canon of Grace</button>
+        <button type="button" class="track-btn" data-track="hymn">Sacred Vows</button>
+      </div>
+
+      <div class="music-controls">
+        <button type="button" id="panelPlayBtn" class="btn btn--primary btn--sm">Play</button>
+        <label class="volume-control" for="volumeSlider">
+          <span class="sr-only">Volume</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+            <path d="M19 5a9.5 9.5 0 0 1 0 14"/>
+          </svg>
+          <input type="range" id="volumeSlider" min="0" max="1" step="0.02" value="0.65" />
+        </label>
+      </div>
+
+      <label class="custom-audio-link">
+        <span>Preview your own MP3</span>
+        <input type="file" id="customAudioInput" accept="audio/*" hidden />
+      </label>
+    </div>
+
+    <button type="button" id="musicFab" class="music-fab" aria-label="Open wedding music controls" aria-expanded="false">
+      <span class="music-fab__ring" aria-hidden="true"></span>
+      <svg class="music-fab__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"/>
+        <circle cx="6" cy="18" r="3"/>
+        <circle cx="18" cy="16" r="3"/>
+      </svg>
+      <span class="eq-bars eq-bars--fab" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+  </aside>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close viewer">&times;</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="audio.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
